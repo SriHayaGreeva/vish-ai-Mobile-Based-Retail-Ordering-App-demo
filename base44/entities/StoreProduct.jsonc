@@ -1,0 +1,122 @@
+{
+  "name": "StoreProduct",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string",
+      "description": "Reference to Store"
+    },
+    "store_name": {
+      "type": "string"
+    },
+    "store_code": {
+      "type": "string",
+      "description": "Short store code e.g. ZPN2"
+    },
+    "product_id": {
+      "type": "string",
+      "description": "Reference to Product (master)"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string",
+      "description": "Brand / supplier name"
+    },
+    "product_category": {
+      "type": "string"
+    },
+    "barcode": {
+      "type": "string",
+      "description": "EAN / barcode from the RSP file"
+    },
+    "internal_item_id": {
+      "type": "string",
+      "description": "SAP / internal item number"
+    },
+    "category_code": {
+      "type": "string",
+      "description": "Hierarchy category code"
+    },
+    "uom": {
+      "type": "string",
+      "description": "Unit of measure e.g. EA, KG, LTR"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "price_type": {
+      "type": "string",
+      "enum": [
+        "regular",
+        "promo"
+      ],
+      "default": "regular",
+      "description": "regular = Sales Price (80%), promo = Promotional Price (20%)"
+    },
+    "regular_price": {
+      "type": "number",
+      "description": "Regular selling price AED"
+    },
+    "promo_price": {
+      "type": "number",
+      "description": "Promotional price AED (null if no promo)"
+    },
+    "promo_label": {
+      "type": "string",
+      "description": "e.g. '20% OFF' or 'Buy 2 Get 1'"
+    },
+    "promo_start": {
+      "type": "string",
+      "format": "date"
+    },
+    "promo_end": {
+      "type": "string",
+      "format": "date"
+    },
+    "valid_from": {
+      "type": "string",
+      "description": "Price validity start (from RSP file)"
+    },
+    "valid_to": {
+      "type": "string",
+      "description": "Price validity end (from RSP file)"
+    },
+    "stock_quantity": {
+      "type": "number",
+      "default": 0
+    },
+    "in_stock": {
+      "type": "boolean",
+      "default": true
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "store_id",
+    "product_id",
+    "regular_price"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": null,
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

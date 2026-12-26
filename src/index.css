@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 38 100% 99%;
+    --foreground: 20 30% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 20 30% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 30% 12%;
+    --primary: 30 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 36 80% 93%;
+    --secondary-foreground: 20 30% 12%;
+    --muted: 36 50% 93%;
+    --muted-foreground: 20 15% 45%;
+    --accent: 26 60% 22%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 36 40% 86%;
+    --input: 36 40% 86%;
+    --ring: 30 100% 50%;
+    --chart-1: 30 100% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 26 60% 22%;
+    --chart-4: 43 74% 60%;
+    --chart-5: 340 65% 55%;
+    --radius: 0.75rem;
+    --font-heading: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sidebar-background: 26 60% 22%;
+    --sidebar-foreground: 38 80% 96%;
+    --sidebar-primary: 30 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 26 50% 30%;
+    --sidebar-accent-foreground: 38 80% 96%;
+    --sidebar-border: 26 40% 30%;
+    --sidebar-ring: 30 100% 50%;
+  }
+
+  .dark {
+    --background: 20 30% 6%;
+    --foreground: 38 80% 96%;
+    --card: 20 30% 9%;
+    --card-foreground: 38 80% 96%;
+    --popover: 20 30% 9%;
+    --popover-foreground: 38 80% 96%;
+    --primary: 30 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 26 30% 15%;
+    --secondary-foreground: 38 80% 96%;
+    --muted: 26 30% 15%;
+    --muted-foreground: 36 10% 55%;
+    --accent: 30 90% 48%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 26 30% 18%;
+    --input: 26 30% 18%;
+    --ring: 30 100% 50%;
+    --chart-1: 30 100% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 38 80% 70%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 20 30% 6%;
+    --sidebar-foreground: 38 80% 96%;
+    --sidebar-primary: 30 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 26 40% 14%;
+    --sidebar-accent-foreground: 38 80% 96%;
+    --sidebar-border: 26 30% 15%;
+    --sidebar-ring: 30 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    overscroll-behavior-y: none;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    overscroll-behavior-y: none;
+  }
+  #root {
+    overscroll-behavior-y: none;
+  }
+
+  /* Native-like WebView: disable text selection on chrome/UI elements */
+  button, [role="button"], a, nav, header, label, img, svg,
+  h1, h2, h3, h4, h5, h6 {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Keep selection active for content: inputs, message bubbles, text logs */
+  input, textarea, [contenteditable="true"],
+  .selectable, .selectable * {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+}
+
+@layer utilities {
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
+  }
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .mb-safe {
+    margin-bottom: env(safe-area-inset-bottom);
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-amber-500;
+  }
+  .glass {
+    @apply bg-white/70 backdrop-blur-xl border border-white/20;
+  }
+}

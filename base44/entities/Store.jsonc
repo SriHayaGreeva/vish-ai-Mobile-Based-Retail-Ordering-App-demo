@@ -1,0 +1,89 @@
+{
+  "name": "Store",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Store name"
+    },
+    "code": {
+      "type": "string",
+      "description": "Short store code e.g. DXB-001"
+    },
+    "area": {
+      "type": "string",
+      "description": "Area / neighbourhood"
+    },
+    "emirate": {
+      "type": "string",
+      "enum": [
+        "Abu Dhabi",
+        "Dubai",
+        "Sharjah",
+        "Ajman",
+        "Umm Al Quwain",
+        "Ras Al Khaimah",
+        "Fujairah"
+      ]
+    },
+    "address": {
+      "type": "string"
+    },
+    "lat": {
+      "type": "number",
+      "description": "Latitude"
+    },
+    "lng": {
+      "type": "number",
+      "description": "Longitude"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "manager_id": {
+      "type": "string",
+      "description": "User ID of store manager"
+    },
+    "manager_name": {
+      "type": "string"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "opening_hours": {
+      "type": "string",
+      "description": "e.g. 8am \u2013 11pm"
+    },
+    "delivery_radius_km": {
+      "type": "number",
+      "default": 5
+    },
+    "image_url": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "code",
+    "emirate"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": null,
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

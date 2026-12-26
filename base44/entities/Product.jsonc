@@ -1,0 +1,88 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Product name"
+    },
+    "name_ar": {
+      "type": "string",
+      "description": "Product name in Arabic"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "fruits_vegetables",
+        "dairy_eggs",
+        "meat_poultry",
+        "seafood",
+        "bakery",
+        "beverages",
+        "snacks",
+        "pantry",
+        "frozen",
+        "household",
+        "personal_care",
+        "baby",
+        "pharma"
+      ],
+      "description": "Product category"
+    },
+    "price": {
+      "type": "number",
+      "description": "Price in AED (excl. VAT)"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Product image URL"
+    },
+    "in_stock": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether the product is currently in stock"
+    },
+    "stock_quantity": {
+      "type": "number",
+      "description": "Current stock quantity"
+    },
+    "unit": {
+      "type": "string",
+      "description": "Unit of measurement (kg, piece, pack, litre)"
+    },
+    "is_halal": {
+      "type": "boolean",
+      "default": true
+    },
+    "brand": {
+      "type": "string"
+    },
+    "substitution_group": {
+      "type": "string",
+      "description": "Group ID for finding substitutes"
+    }
+  },
+  "required": [
+    "name",
+    "price",
+    "category"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": null,
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
