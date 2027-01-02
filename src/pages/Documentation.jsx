@@ -79,7 +79,7 @@ export default function Documentation() {
           <AamadmiLogo className="h-20 w-auto rounded-2xl mx-auto mb-6 shadow-xl shadow-primary/30" />
           <h1 className="text-5xl font-display font-bold text-accent mb-3">VISH</h1>
           <p className="text-xl text-muted-foreground mb-1">Agentic AI Personal Shopping Assistant</p>
-          <p className="text-base text-muted-foreground">Barakah Mart · UAE Supermarket & Hypermarket Chain</p>
+          <p className="text-base text-muted-foreground">Example Retail · UAE Supermarket & Hypermarket Chain</p>
           <div className="mt-6 inline-flex gap-6 text-sm text-muted-foreground bg-secondary/40 rounded-2xl px-6 py-3">
             <span><strong>Version:</strong> 1.0 MVP</span>
             <span><strong>Date:</strong> June 2026</span>
@@ -90,13 +90,13 @@ export default function Documentation() {
         <Section title="1. Executive Summary">
           <p className="text-sm text-muted-foreground leading-relaxed mb-4">
             VISH (Virtual Intelligent Shopping Helper) is an agentic AI-powered personal shopping assistant built for
-            Barakah Mart, a UAE-based supermarket and hypermarket chain operating across all 7 emirates.
+            Example Retail, a UAE-based supermarket and hypermarket chain operating across all 7 emirates.
             The product enables customers to describe their grocery needs in natural language — in their preferred
             language — and receive a fully built, budget-aware, halal-compliant basket with live inventory validation,
             substitution consent, and seamless fulfilment orchestration.
           </p>
           <p className="text-sm text-muted-foreground leading-relaxed">
-            The MVP targets the existing Barakah Mart loyalty base and is architected on the Base44 platform
+            The MVP targets the existing Example Retail loyalty base and is architected on the Base44 platform
             (React + Vite frontend, Base44 BaaS backend) with LLM integration via the Core AI integrations package.
           </p>
         </Section>
@@ -350,8 +350,8 @@ export default function Documentation() {
           <Table
             headers={['Item', 'Type', 'Owner', 'Status']}
             rows={[
-              ['SAP inventory API', 'External dependency', 'Barakah Mart IT', 'Pending access'],
-              ['Loyalty member data export', 'Data dependency', 'Barakah Mart CRM', 'Pending'],
+              ['SAP inventory API', 'External dependency', 'Example Retail IT', 'Pending access'],
+              ['Loyalty member data export', 'Data dependency', 'Example Retail CRM', 'Pending'],
               ['WhatsApp Business API', 'Integration', 'Meta', 'Planned Phase 2'],
               ['Base44 Builder+ plan', 'Platform', 'VISH team', 'Required for connectors'],
               ['LLM API credits', 'Cost', 'Base44 platform', 'Budgeted per query'],
@@ -361,7 +361,7 @@ export default function Documentation() {
 
         {/* Footer */}
         <div className="mt-16 pt-8 border-t-2 border-border text-center text-xs text-muted-foreground">
-          <p>VISH by Barakah Mart · Technical & Functional Document v1.0 · June 2026</p>
+          <p>VISH by Example Retail · Technical & Functional Document v1.0 · June 2026</p>
           <p className="mt-1">Confidential — Internal Use Only</p>
         </div>
       </div>

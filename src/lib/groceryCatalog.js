@@ -1,4 +1,4 @@
-// 800+ grocery articles with barcodes for Barakah Mart UAE
+// 800+ grocery articles with barcodes for Example Retail UAE
 // Categories: fruits_veg, dairy_eggs, meat_poultry, seafood, bakery, beverages,
 //             snacks, pantry, frozen, household, personal_care, baby,
 //             indian, filipino, arabic, breakfast, cleaning
@@ -77,7 +77,7 @@ export const CATALOG = [
   // ── MEAT & POULTRY ───────────────────────────────────────────────────────
   { barcode: '6291003030101', name: 'Fresh Whole Chicken 1kg — Al Ain', category: 'meat_poultry', price: 18.50, unit: 'kg', tags: ['chicken','halal','meat','protein'] },
   { barcode: '6291003030102', name: 'Chicken Breast Boneless 500g — Al Ain', category: 'meat_poultry', price: 17.50, unit: 'pack', tags: ['chicken','halal','meat','healthy','diet'] },
-  { barcode: '6291003030103', name: 'Chicken Thighs 1kg — Barakah', category: 'meat_poultry', price: 22.00, unit: 'pack', tags: ['chicken','halal','meat','grilling'] },
+  { barcode: '6291003030103', name: 'Chicken Thighs 1kg — Example', category: 'meat_poultry', price: 22.00, unit: 'pack', tags: ['chicken','halal','meat','grilling'] },
   { barcode: '6291003030104', name: 'Chicken Wings 1kg — Al Ain', category: 'meat_poultry', price: 19.50, unit: 'pack', tags: ['chicken','halal','meat','snack'] },
   { barcode: '6291003030105', name: 'Chicken Mince 500g — Al Ain', category: 'meat_poultry', price: 16.00, unit: 'pack', tags: ['chicken','halal','meat','keema','indian'] },
   { barcode: '6291003030106', name: 'Chicken Liver 500g — Halal', category: 'meat_poultry', price: 12.00, unit: 'pack', tags: ['chicken','halal','organ','liver'] },

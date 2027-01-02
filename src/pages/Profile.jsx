@@ -96,7 +96,7 @@ export default function Profile() {
 
   const generateTempEmail = () => {
     const rand = Math.random().toString(36).slice(2, 8);
-    setInviteEmail(`user_${rand}@barakahmart.local`);
+    setInviteEmail(`user_${rand}@example.test`);
   };
 
   const sendInvite = async () => {
@@ -187,7 +187,7 @@ export default function Profile() {
                 <User className="w-7 h-7 text-white" />
               </div>
               <div className="flex-1 min-w-0">
-                <h2 className="font-heading font-bold text-lg text-accent">Barakah Mart Shopper</h2>
+                <h2 className="font-heading font-bold text-lg text-accent">Example Retail Shopper</h2>
                 <p className="text-sm text-muted-foreground">Loyalty Member since 2023</p>
                 <div className="flex items-center gap-2 mt-1 flex-wrap">
                   <Badge className="bg-primary/10 text-primary rounded-lg text-xs">⭐ Gold Member</Badge>

@@ -49,7 +49,7 @@ export default function AnalyticsSummaryReport({ onClose }) {
                 <AamadmiLogo className="h-10 w-auto rounded-lg" />
                 <div>
                   <h1 className="text-2xl font-bold text-gray-900">VISH Analytics Summary</h1>
-                  <p className="text-xs text-gray-500">Barakah Mart · AI Shopping Assistant</p>
+                  <p className="text-xs text-gray-500">Example Retail · AI Shopping Assistant</p>
                 </div>
               </div>
             </div>
@@ -173,7 +173,7 @@ export default function AnalyticsSummaryReport({ onClose }) {
 
           {/* Footer */}
           <div className="border-t border-gray-200 pt-4 text-xs text-gray-400 flex justify-between">
-            <span>VISH by Barakah Mart · Analytics Summary · {reportDate}</span>
+            <span>VISH by Example Retail · Analytics Summary · {reportDate}</span>
             <span>Confidential — Management Use Only</span>
           </div>
         </div>

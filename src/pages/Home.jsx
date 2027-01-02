@@ -72,10 +72,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <AamadmiLogo className="h-8 w-auto rounded-lg" />
-            <span className="font-heading font-semibold text-accent">VISH by Barakah Mart</span>
+            <span className="font-heading font-semibold text-accent">VISH by Example Retail</span>
           </div>
           <p className="text-sm text-muted-foreground">
-            © 2025 Barakah Mart. 45 stores across all 7 UAE emirates.
+            © 2025 Example Retail. 45 stores across all 7 UAE emirates.
           </p>
         </div>
       </footer>

@@ -152,8 +152,8 @@ export default function OrderTracking({ order, onBack, onCancel, onDispute, canc
         <p className="text-xs text-blue-600">
           {isDelivered && !order.dispute ? 'Received a wrong or missing item? Tap "Raise Dispute" above.' : ''}
           {!isDelivered && !isCancelled && onCancel ? 'Changed your mind? You can cancel from above.' : ''}
-          {isCancelled ? 'For refund queries, contact support at support@barakahmart.ae' : ''}
-          {!onCancel && !onDispute && !isCancelled ? 'Contact support at support@barakahmart.ae or call 800-BARAKAH' : ''}
+          {isCancelled ? 'For refund queries, contact support at support@example.test' : ''}
+          {!onCancel && !onDispute && !isCancelled ? 'Contact support at support@example.test or call 800-EXAMPLE' : ''}
         </p>
       </div>
 

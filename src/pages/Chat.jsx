@@ -474,7 +474,7 @@ export default function Chat() {
             <h1 className="font-heading font-semibold text-accent">VISH</h1>
             <p className="text-xs text-emerald-500 flex items-center gap-1">
               <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full inline-block" />
-              Online — Barakah Mart
+              Online — Example Retail
             </p>
           </div>
         </div>
@@ -495,7 +495,7 @@ export default function Chat() {
             <h1 className="font-heading font-semibold text-accent">VISH</h1>
             <p className="text-xs text-emerald-500 flex items-center gap-1">
               <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full inline-block" />
-              Online — Barakah Mart
+              Online — Example Retail
             </p>
           </div>
         </div>

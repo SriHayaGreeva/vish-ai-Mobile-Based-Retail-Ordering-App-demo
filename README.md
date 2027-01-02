@@ -46,4 +46,4 @@ Open [Base44](https://base44.com) and click **Publish**. Docs: https://docs.base
 
 ## Owner
 
-Srinivasulu Duddu — Head of Information Systems, UAE retail group, Dubai.
+

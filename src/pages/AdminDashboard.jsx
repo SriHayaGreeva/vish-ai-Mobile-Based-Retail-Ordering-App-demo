@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { motion } from 'framer-motion';
 import { Users, ShoppingBag, TrendingUp, TrendingDown, AlertTriangle, Package, DollarSign, BarChart2, LogOut, Clock, Percent, Star, Store, Tag, Gift, Barcode, Plug } from 'lucide-react';
-import SapIntegration from '@/components/admin/sap/SapIntegration';
 import ReportsDownload from '@/components/admin/ReportsDownload';
 import BarcodePriceUpload from '@/components/admin/BarcodePriceUpload';
 import PriceHistoryReport from '@/components/admin/PriceHistoryReport';
@@ -167,7 +166,7 @@ export default function AdminDashboard() {
           <AamadmiLogo className="h-9 w-auto rounded-lg" />
           <div>
             <p className="font-heading font-bold text-base leading-tight">VISH Admin</p>
-            <p className="text-white/60 text-xs">Barakah Mart Control Panel</p>
+            <p className="text-white/60 text-xs">Example Retail Control Panel</p>
           </div>
         </div>
         <div className="flex items-center gap-3">
@@ -486,7 +485,6 @@ export default function AdminDashboard() {
             )}
 
             {/* SAP INTEGRATION TAB */}
-            {activeTab === 'sap' && <SapIntegration />}
 
             {/* CUSTOMERS TAB */}
             {activeTab === 'customers' && (

@@ -22,7 +22,7 @@ const slides = [
     tag: 'Product Pitch · June 2026',
     title: 'Meet VISH',
     subtitle: 'Agentic AI Personal Shopping Assistant',
-    body: 'Barakah Mart · UAE Supermarket & Hypermarket Chain',
+    body: 'Example Retail · UAE Supermarket & Hypermarket Chain',
     note: '~2 min',
   },
   {
@@ -134,7 +134,7 @@ const slides = [
     id: 9,
     type: 'business',
     tag: 'Slide 9 · Business Model & ROI',
-    title: 'Revenue impact for Barakah Mart',
+    title: 'Revenue impact for Example Retail',
     note: '~2 min',
     revenues: [
       { icon: ShoppingBasket, label: 'Basket GMV uplift', value: '+12%', sub: 'vs manual app orders' },
@@ -423,7 +423,7 @@ function SlideClose({ slide }) {
       </div>
       <div className="bg-accent rounded-2xl p-6 text-center">
         <p className="text-white/80 italic text-lg">"{slide.closing}"</p>
-        <p className="text-white/50 text-sm mt-3">— VISH Product Vision · Barakah Mart</p>
+        <p className="text-white/50 text-sm mt-3">— VISH Product Vision · Example Retail</p>
       </div>
     </div>
   );

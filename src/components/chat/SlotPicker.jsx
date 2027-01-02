@@ -12,9 +12,9 @@ const deliverySlots = [
 ];
 
 const stores = [
-  { id: 1, name: 'Barakah Mart — Dubai Marina', distance: '2.3 km' },
-  { id: 2, name: 'Barakah Mart — JBR', distance: '3.8 km' },
-  { id: 3, name: 'Barakah Mart — Al Barsha', distance: '5.1 km' },
+  { id: 1, name: 'Example Retail — Dubai Marina', distance: '2.3 km' },
+  { id: 2, name: 'Example Retail — JBR', distance: '3.8 km' },
+  { id: 3, name: 'Example Retail — Al Barsha', distance: '5.1 km' },
 ];
 
 export default function SlotPicker({ onConfirm }) {

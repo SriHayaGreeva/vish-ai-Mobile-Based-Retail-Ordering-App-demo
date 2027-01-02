@@ -289,7 +289,7 @@ function TechnicalArchFlow() {
             {[
               { name: 'SAP Inventory API', status: '⏳ Pending', color: 'bg-yellow-50 border-yellow-300' },
               { name: 'WhatsApp Business API', status: '📅 Phase 2', color: 'bg-green-50 border-green-300' },
-              { name: 'Barakah Loyalty CRM', status: '⏳ Pending', color: 'bg-yellow-50 border-yellow-300' },
+              { name: 'Example Loyalty CRM', status: '⏳ Pending', color: 'bg-yellow-50 border-yellow-300' },
               { name: 'Google OAuth', status: '✅ Live', color: 'bg-green-50 border-green-300' },
               { name: 'OpenAI / Gemini LLM', status: '✅ via Base44', color: 'bg-green-50 border-green-300' },
             ].map((dep, i) => (
@@ -801,7 +801,7 @@ export default function FlowDiagram() {
 
         {/* Footer */}
         <div className="mt-10 pt-5 border-t-2 border-gray-200 text-center text-[9px] text-gray-400">
-          VISH by Barakah Mart · Flow Diagrams v1.0 · June 2026 · Internal & Confidential · 8 Sections
+          VISH by Example Retail · Flow Diagrams v1.0 · June 2026 · Internal & Confidential · 8 Sections
         </div>
       </div>
 

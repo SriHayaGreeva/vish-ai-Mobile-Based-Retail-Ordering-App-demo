@@ -4,7 +4,7 @@ const COMPANY = {
   name: 'VISH Grocery',
   trn: '100-XXXX-XXXX-XXXX',
   address: 'Dubai, United Arab Emirates',
-  email: 'care@vish.ae',
+  email: 'care@example.test',
   phone: '+971 4 XXX XXXX',
 };
 

@@ -35,7 +35,7 @@ const CUISINES = [
 
 const CUISINE_BRANDS = {
   indian: ['India Gate', 'Laxmi', 'Organic India', 'Pillsbury', 'ID Fresh', 'KLF Nirmal', 'Eastern', 'MDH', 'Shan', 'Mother Dairy', 'Amul', 'Patak\'s'],
-  arabic: ['Al Ain', 'Al Foah', 'Bateel', 'Durra', 'Al Wadi', 'Al Hommous', 'Haifa', 'Almarai', 'Al Kabeer', 'Al Amira', 'Barakah Butcher', 'Ajmal', 'Brooke Bond', 'Al Rawabi', 'Modern Bakery'],
+  arabic: ['Al Ain', 'Al Foah', 'Bateel', 'Durra', 'Al Wadi', 'Al Hommous', 'Haifa', 'Almarai', 'Al Kabeer', 'Al Amira', 'Example Butcher', 'Ajmal', 'Brooke Bond', 'Al Rawabi', 'Modern Bakery'],
   filipino: ['Doña Maria', 'Clara Olé', 'Purefoods', 'Mang Inasal', 'SeaFresh', 'Mama Sita\'s', 'Lucky Me', 'Fil Choice', 'Tropicana PH'],
 };
 
@@ -456,7 +456,7 @@ export default function Shop() {
           {/* Hero banner */}
           <div className="bg-gradient-to-r from-accent to-accent/80 rounded-2xl p-5 mb-5 text-white relative overflow-hidden">
             <div className="absolute right-0 top-0 bottom-0 w-32 flex items-center justify-center text-6xl opacity-20">🛒</div>
-            <p className="text-xs font-semibold text-white/60 uppercase tracking-wider mb-1">Barakah Mart</p>
+            <p className="text-xs font-semibold text-white/60 uppercase tracking-wider mb-1">Example Retail</p>
             <h1 className="text-xl font-display font-bold mb-1">Fresh Groceries · Indian · Arabic · Filipino</h1>
             <p className="text-sm text-white/70">45 stores across all 7 UAE emirates · Halal certified · Same-day delivery</p>
             <div className="flex gap-2 mt-3">
